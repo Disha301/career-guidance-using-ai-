@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progress — CareerOS AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="container">
+    <h1>Progress & Analytics</h1>
+    <p class="text-muted mb-3">Visualize your career growth, interview performance and roadmap completion over time.</p>
+
+    <div class="grid grid-4 mb-3">
+      <div class="glass stat-card"><div class="label">Resumes</div><div class="value" id="p-resumes">0</div></div>
+      <div class="glass stat-card"><div class="label">Assessments</div><div class="value" id="p-assessments">0</div></div>
+      <div class="glass stat-card"><div class="label">Interviews</div><div class="value" id="p-interviews">0</div></div>
+      <div class="glass stat-card"><div class="label">Readiness</div><div class="value" id="p-readiness">0%</div></div>
+    </div>
+
+    <div class="grid grid-2 mb-3">
+      <div class="glass">
+        <h3 style="margin-bottom:12px;">Interview Scores Over Time</h3>
+        <div class="chart-wrap"><canvas id="chart-interview"></canvas></div>
+        <p class="text-muted text-center mt-1" style="font-size:13px;">Average: <strong id="p-avg" style="color:var(--accent);">0%</strong></p>
+      </div>
+      <div class="glass">
+        <h3 style="margin-bottom:12px;">Skill Growth (per Resume)</h3>
+        <div class="chart-wrap"><canvas id="chart-skills"></canvas></div>
+      </div>
+      <div class="glass">
+        <h3 style="margin-bottom:12px;">Roadmap Completion</h3>
+        <div class="chart-wrap"><canvas id="chart-roadmap"></canvas></div>
+      </div>
+      <div class="glass">
+        <h3 style="margin-bottom:12px;">Assessment Activity</h3>
+        <div class="chart-wrap"><canvas id="chart-assessment"></canvas></div>
+      </div>
+    </div>
+  </main>
+<script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/progress.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume History — CareerOS AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="container">
+    <h1>Resume History</h1>
+    <p class="text-muted mb-3">Every resume you upload is preserved. AI extracts skills, projects, education, experience and certifications.</p>
+
+    <div class="glass mb-3">
+      <h3 style="margin-bottom:12px;">Upload New Resume</h3>
+      <form id="upload-form">
+        <div class="form-group">
+          <label>PDF file (max 10MB)</label>
+          <input type="file" id="resume-file" accept="application/pdf" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Upload & Analyze</button>
+      </form>
+    </div>
+
+    <div class="glass mb-3">
+      <h3 style="margin-bottom:12px;">Compare Two Resumes</h3>
+      <p class="text-muted mb-2" style="font-size:13px;">Pick an older and newer version to see what's changed.</p>
+      <div class="grid grid-3" style="align-items:end;">
+        <div class="form-group">
+          <label>Older</label>
+          <select id="cmp-a"></select>
+        </div>
+        <div class="form-group">
+          <label>Newer</label>
+          <select id="cmp-b"></select>
+        </div>
+        <button class="btn btn-accent" id="compare-btn" style="margin-bottom:16px;">Compare</button>
+      </div>
+      <div id="compare-result"></div>
+    </div>
+
+    <h3 class="section-title">All Resumes</h3>
+    <div id="resume-list"></div>
+  </main>
+<script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/resume.js"></script>
+</body>
+</html>

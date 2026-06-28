@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roadmap — CareerOS AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="container">
+    <h1>6-Month Learning Roadmap</h1>
+    <p class="text-muted mb-3">AI-generated month-by-month plan with topics, projects, resources and trackable milestones.</p>
+
+    <div class="glass mb-3">
+      <h3 style="margin-bottom:12px;">Generate New Roadmap</h3>
+      <div class="grid grid-3" style="align-items:end;">
+        <div class="form-group" style="grid-column:span 2;">
+          <label>Target Role</label>
+          <input type="text" id="roadmap-role" placeholder="e.g., Full-Stack Engineer" />
+        </div>
+        <button class="btn btn-primary" id="generate-roadmap-btn" style="margin-bottom:16px;">Generate Roadmap</button>
+      </div>
+    </div>
+
+    <div id="roadmap-container"></div>
+  </main>
+<script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/roadmap.js"></script>
+</body>
+</html>

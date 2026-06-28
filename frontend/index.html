@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerOS AI — Your AI-Powered Career Copilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="/" class="logo">CareerOS AI</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How it Works</a>
+      <a href="/login.html">Login</a>
+      <a href="/register.html" class="btn btn-primary btn-sm">Get Started</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="hero-badge">AI-POWERED CAREER PLATFORM</span>
+    <h1>Discover your career. <br/>Bridge your skill gaps. <br/>Land the role.</h1>
+    <p>CareerOS AI assesses your strengths, parses your resume, generates personalized 6-month roadmaps and mock interviews — all powered by GPT.</p>
+    <div class="cta">
+      <a href="/register.html" class="btn btn-primary">Start Free →</a>
+      <a href="/login.html" class="btn btn-ghost">I have an account</a>
+    </div>
+  </section>
+
+  <section id="features" class="feature-grid">
+    <div class="glass feature">
+      <div class="icon">📄</div>
+      <h3>Resume Intelligence</h3>
+      <p>Upload PDFs — AI extracts skills, projects, experience, education and certifications automatically.</p>
+    </div>
+    <div class="glass feature">
+      <div class="icon">🧭</div>
+      <h3>Career Assessment</h3>
+      <p>10-step assessment covering personality, interests, skills, and aspirations — saved across attempts.</p>
+    </div>
+    <div class="glass feature">
+      <div class="icon">🎯</div>
+      <h3>Career Recommendations</h3>
+      <p>Top role matches with suitability scores, growth potential, demand and difficulty insights.</p>
+    </div>
+    <div class="glass feature">
+      <div class="icon">🧩</div>
+      <h3>Skill Gap Analysis</h3>
+      <p>Pinpoint missing skills, certifications and project ideas to reach your target role.</p>
+    </div>
+    <div class="glass feature">
+      <div class="icon">🗺️</div>
+      <h3>6-Month Roadmap</h3>
+      <p>Personalized monthly plan with topics, projects, resources and trackable milestones.</p>
+    </div>
+    <div class="glass feature">
+      <div class="icon">🎤</div>
+      <h3>AI Mock Interviews</h3>
+      <p>Generate technical, behavioral, system-design and HR questions. Get scored on 5 dimensions.</p>
+    </div>
+    <div class="glass feature">
+      <div class="icon">📊</div>
+      <h3>Progress Analytics</h3>
+      <p>Live charts of interview scores, skill growth, roadmap completion and career readiness.</p>
+    </div>
+    <div class="glass feature">
+      <div class="icon">📑</div>
+      <h3>PDF Reports</h3>
+      <p>Download a beautifully formatted career report covering everything in one document.</p>
+    </div>
+    <div class="glass feature">
+      <div class="icon">🔁</div>
+      <h3>Resume Comparison</h3>
+      <p>Compare two versions of your resume and see AI-calculated improvement score.</p>
+    </div>
+  </section>
+
+  <section id="how" class="container">
+    <h2 style="text-align:center;font-size:32px;margin-bottom:32px;">How CareerOS AI Works</h2>
+    <div class="grid grid-4">
+      <div class="glass">
+        <div style="font-size:32px;font-weight:800;color:var(--accent);margin-bottom:8px;">01</div>
+        <h3>Sign Up</h3>
+        <p class="text-muted" style="font-size:14px;">Create your account in seconds.</p>
+      </div>
+      <div class="glass">
+        <div style="font-size:32px;font-weight:800;color:var(--accent);margin-bottom:8px;">02</div>
+        <h3>Upload & Assess</h3>
+        <p class="text-muted" style="font-size:14px;">Drop your resume and complete the assessment.</p>
+      </div>
+      <div class="glass">
+        <div style="font-size:32px;font-weight:800;color:var(--accent);margin-bottom:8px;">03</div>
+        <h3>Get Insights</h3>
+        <p class="text-muted" style="font-size:14px;">Receive matches, roadmap and skill gap analysis.</p>
+      </div>
+      <div class="glass">
+        <div style="font-size:32px;font-weight:800;color:var(--accent);margin-bottom:8px;">04</div>
+        <h3>Practice & Grow</h3>
+        <p class="text-muted" style="font-size:14px;">Take mock interviews, track milestones, repeat.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="/register.html" class="btn btn-primary">Get started — it's free</a>
+    </div>
+  </section>
+
+  <footer style="text-align:center;padding:40px 20px;color:var(--text-muted);font-size:13px;border-top:1px solid var(--border);margin-top:60px;">
+    © <span id="year"></span> CareerOS AI · Built with Node.js, MongoDB, OpenAI
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+ <script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — CareerOS AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="container" id="admin-container">
+    <h1>Admin Dashboard</h1>
+    <p class="text-muted mb-3">System-wide analytics and user management.</p>
+
+    <div class="grid grid-4 mb-3">
+      <div class="glass stat-card"><div class="label">Total Users</div><div class="value" id="a-users">0</div></div>
+      <div class="glass stat-card"><div class="label">Total Resumes</div><div class="value" id="a-resumes">0</div></div>
+      <div class="glass stat-card"><div class="label">Assessments</div><div class="value" id="a-assessments">0</div></div>
+      <div class="glass stat-card"><div class="label">Interviews</div><div class="value" id="a-interviews">0</div></div>
+      <div class="glass stat-card"><div class="label">Avg Interview Score</div><div class="value" id="a-avg">0%</div></div>
+      <div class="glass stat-card"><div class="label">Career Reports</div><div class="value" id="a-reports">0</div></div>
+    </div>
+
+    <div class="grid grid-2 mb-3">
+      <div class="glass">
+        <h3 style="margin-bottom:12px;">Most Popular Career Recommendations</h3>
+        <div class="chart-wrap"><canvas id="a-popular"></canvas></div>
+      </div>
+      <div class="glass">
+        <h3 style="margin-bottom:12px;">Top Skill Gaps</h3>
+        <div id="a-gaps"></div>
+      </div>
+    </div>
+
+    <h3 class="section-title">Users</h3>
+    <div class="glass" style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Email</th><th>Role</th><th>Created</th><th>Last Login</th></tr>
+        </thead>
+        <tbody id="a-users-table"></tbody>
+      </table>
+    </div>
+  </main>
+<script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

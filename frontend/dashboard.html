@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — CareerOS AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/dashboard.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="container">
+    <div class="dash-header">
+      <div>
+        <h1 id="welcome">Welcome</h1>
+        <p class="text-muted">Here's your career snapshot.</p>
+      </div>
+    </div>
+
+    <div class="grid grid-4 mb-3">
+      <div class="glass stat-card">
+        <div class="label">Resumes</div>
+        <div class="value" id="stat-resumes">0</div>
+      </div>
+      <div class="glass stat-card">
+        <div class="label">Assessments</div>
+        <div class="value" id="stat-assessments">0</div>
+      </div>
+      <div class="glass stat-card">
+        <div class="label">Mock Interviews</div>
+        <div class="value" id="stat-interviews">0</div>
+      </div>
+      <div class="glass stat-card">
+        <div class="label">Avg Interview Score</div>
+        <div class="value" id="stat-avg">0%</div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 mb-3">
+      <div class="glass" style="display:flex;align-items:center;gap:24px;">
+        <div class="readiness-ring">
+          <svg width="140" height="140">
+            <circle cx="70" cy="70" r="54" stroke="rgba(255,255,255,0.08)" stroke-width="14" fill="none"></circle>
+            <circle id="ring-progress" cx="70" cy="70" r="54" stroke="url(#grad)" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="0" stroke-dashoffset="0"></circle>
+            <defs>
+              <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#6366f1"/>
+                <stop offset="100%" stop-color="#22d3ee"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="ring-text"><span id="ring-text">0</span><small>READINESS</small></div>
+        </div>
+        <div>
+          <h3>Career Readiness Score</h3>
+          <p class="text-muted" style="font-size:14px;">A composite of your assessments, interviews, resumes and completed milestones. Aim for 80+ before applying.</p>
+        </div>
+      </div>
+      <div class="glass">
+        <h3 style="margin-bottom:12px;">Quick Actions</h3>
+        <div class="grid grid-2" style="gap:10px;">
+          <a class="glass quick-action" href="/assessment.html">
+            <h4>📝 Take Assessment</h4>
+            <p>10-step career assessment</p>
+          </a>
+          <a class="glass quick-action" href="/resume-history.html">
+            <h4>📄 Upload Resume</h4>
+            <p>AI-parse your PDF</p>
+          </a>
+          <a class="glass quick-action" href="/career-report.html">
+            <h4>🎯 Career Report</h4>
+            <p>AI recommendations</p>
+          </a>
+          <a class="glass quick-action" href="/interview.html">
+            <h4>🎤 Mock Interview</h4>
+            <p>AI-driven practice</p>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="section-title">Latest Activity</h3>
+    <div class="grid grid-2">
+      <div class="glass">
+        <h4 style="margin-bottom:12px;">Latest Resume</h4>
+        <div id="latest-resume"></div>
+      </div>
+      <div class="glass">
+        <h4 style="margin-bottom:12px;">Latest Assessment</h4>
+        <div id="latest-assessment"></div>
+      </div>
+    </div>
+  </main>
+<script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

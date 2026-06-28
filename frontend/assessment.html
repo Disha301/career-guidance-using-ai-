@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assessment — CareerOS AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/assessment.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="container" style="max-width:880px;">
+    <h1 style="margin-bottom:6px;">Career Assessment</h1>
+    <p class="text-muted mb-3">Answer 10 short steps. You can retake this anytime.</p>
+
+    <div class="progress mb-3"><div class="progress-bar" id="assess-progress" style="width:10%;"></div></div>
+
+    <div class="stepper">
+      <div class="step active"><div class="dot">1</div>Edu</div>
+      <div class="step"><div class="dot">2</div>Tech</div>
+      <div class="step"><div class="dot">3</div>Soft</div>
+      <div class="step"><div class="dot">4</div>Interests</div>
+      <div class="step"><div class="dot">5</div>Persona</div>
+      <div class="step"><div class="dot">6</div>Goals</div>
+      <div class="step"><div class="dot">7</div>Work</div>
+      <div class="step"><div class="dot">8</div>Confide.</div>
+      <div class="step"><div class="dot">9</div>Solving</div>
+      <div class="step"><div class="dot">10</div>Learning</div>
+    </div>
+
+    <div class="glass">
+      <!-- Step 1: Education -->
+      <div class="step-content active">
+        <h3 style="margin-bottom:14px;">1. Education</h3>
+        <div class="form-group">
+          <label>Highest degree</label>
+          <select data-text-field="degree">
+            <option value="">Select...</option>
+            <option>High School</option>
+            <option>Associate</option>
+            <option>Bachelor's</option>
+            <option>Master's</option>
+            <option>PhD</option>
+            <option>Self-taught</option>
+            <option>Bootcamp</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Field of study</label>
+          <input type="text" data-text-field="field" placeholder="e.g., Computer Science" />
+        </div>
+        <div class="form-group">
+          <label>Year completed (or expected)</label>
+          <input type="text" data-text-field="gradYear" placeholder="2024" />
+        </div>
+      </div>
+
+      <!-- Step 2: Technical skills (tags) -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">2. Technical Skills</h3>
+        <p class="text-muted mb-2" style="font-size:13px;">Type a skill and press Enter to add.</p>
+        <div class="tag-input" data-field="strengths">
+          <input type="text" placeholder="e.g., Python, React, AWS..." />
+        </div>
+      </div>
+
+      <!-- Step 3: Soft skills -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">3. Soft Skills</h3>
+        <p class="text-muted mb-2" style="font-size:13px;">Select all that apply.</p>
+        <div class="option-grid" data-field="softSkills" data-multi="true">
+          <div class="option-card" data-value="Communication">Communication</div>
+          <div class="option-card" data-value="Leadership">Leadership</div>
+          <div class="option-card" data-value="Teamwork">Teamwork</div>
+          <div class="option-card" data-value="Problem Solving">Problem Solving</div>
+          <div class="option-card" data-value="Critical Thinking">Critical Thinking</div>
+          <div class="option-card" data-value="Time Management">Time Management</div>
+          <div class="option-card" data-value="Adaptability">Adaptability</div>
+          <div class="option-card" data-value="Creativity">Creativity</div>
+        </div>
+      </div>
+
+      <!-- Step 4: Interests -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">4. Interests</h3>
+        <p class="text-muted mb-2" style="font-size:13px;">Add as many as you like.</p>
+        <div class="tag-input" data-field="interests">
+          <input type="text" placeholder="e.g., Web Dev, AI, Design, Gaming..." />
+        </div>
+      </div>
+
+      <!-- Step 5: Personality -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">5. Personality Traits</h3>
+        <div class="option-grid" data-field="personality" data-multi="true">
+          <div class="option-card" data-value="Introvert">Introvert</div>
+          <div class="option-card" data-value="Extrovert">Extrovert</div>
+          <div class="option-card" data-value="Analytical">Analytical</div>
+          <div class="option-card" data-value="Creative">Creative</div>
+          <div class="option-card" data-value="Detail-oriented">Detail-oriented</div>
+          <div class="option-card" data-value="Big-picture thinker">Big-picture thinker</div>
+        </div>
+        <p class="text-muted mb-2 mt-2" style="font-size:13px;">Or add custom traits:</p>
+        <div class="tag-input" data-field="personalityTraits">
+          <input type="text" placeholder="e.g., Curious, Patient..." />
+        </div>
+      </div>
+
+      <!-- Step 6: Career goals -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">6. Career Aspirations</h3>
+        <p class="text-muted mb-2" style="font-size:13px;">What do you want to achieve in your career?</p>
+        <div class="tag-input" data-field="careerGoals">
+          <input type="text" placeholder="e.g., Become a tech lead, work at FAANG, freelance..." />
+        </div>
+      </div>
+
+      <!-- Step 7: Work prefs -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">7. Work Preferences</h3>
+        <p class="text-muted mb-2" style="font-size:13px;">Choose your preferred work style.</p>
+        <div class="option-grid" data-field="workStyle">
+          <div class="option-card" data-value="Remote">Fully Remote</div>
+          <div class="option-card" data-value="Hybrid">Hybrid</div>
+          <div class="option-card" data-value="On-site">On-site</div>
+          <div class="option-card" data-value="Freelance">Freelance</div>
+        </div>
+      </div>
+
+      <!-- Step 8: Confidence -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">8. Confidence Level</h3>
+        <p class="text-muted mb-2" style="font-size:13px;">How confident are you in your skills today? (1 = low, 10 = high)</p>
+        <div class="scale" data-field="confidence">
+          <button class="scale-btn" data-value="1">1</button>
+          <button class="scale-btn" data-value="2">2</button>
+          <button class="scale-btn" data-value="3">3</button>
+          <button class="scale-btn" data-value="4">4</button>
+          <button class="scale-btn" data-value="5">5</button>
+          <button class="scale-btn" data-value="6">6</button>
+          <button class="scale-btn" data-value="7">7</button>
+          <button class="scale-btn" data-value="8">8</button>
+          <button class="scale-btn" data-value="9">9</button>
+          <button class="scale-btn" data-value="10">10</button>
+        </div>
+      </div>
+
+      <!-- Step 9: Problem solving -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">9. Problem Solving Ability</h3>
+        <p class="text-muted mb-2" style="font-size:13px;">Rate how you tackle complex problems.</p>
+        <div class="scale" data-field="problemSolving">
+          <button class="scale-btn" data-value="1">1</button>
+          <button class="scale-btn" data-value="2">2</button>
+          <button class="scale-btn" data-value="3">3</button>
+          <button class="scale-btn" data-value="4">4</button>
+          <button class="scale-btn" data-value="5">5</button>
+          <button class="scale-btn" data-value="6">6</button>
+          <button class="scale-btn" data-value="7">7</button>
+          <button class="scale-btn" data-value="8">8</button>
+          <button class="scale-btn" data-value="9">9</button>
+          <button class="scale-btn" data-value="10">10</button>
+        </div>
+        <p class="text-muted mb-2 mt-2" style="font-size:13px;">What's a weakness you'd like to improve?</p>
+        <div class="tag-input" data-field="weaknesses">
+          <input type="text" placeholder="e.g., Public speaking, Algorithms..." />
+        </div>
+      </div>
+
+      <!-- Step 10: Learning style -->
+      <div class="step-content">
+        <h3 style="margin-bottom:14px;">10. Learning Style</h3>
+        <div class="option-grid" data-field="learningStyle">
+          <div class="option-card" data-value="Visual">Visual (videos, diagrams)</div>
+          <div class="option-card" data-value="Reading">Reading (books, docs)</div>
+          <div class="option-card" data-value="Hands-on">Hands-on (projects)</div>
+          <div class="option-card" data-value="Social">Social (groups, mentors)</div>
+        </div>
+      </div>
+
+      <div class="flex-between mt-3">
+        <button class="btn btn-ghost" id="prev-btn">← Previous</button>
+        <button class="btn btn-primary" id="next-btn">Next →</button>
+      </div>
+    </div>
+  </main>
+<script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/assessment.js"></script>
+</body>
+</html>

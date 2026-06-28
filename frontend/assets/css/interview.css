@@ -1,0 +1,89 @@
+/* Interview UI */
+.iv-setup {
+  max-width: 520px;
+  margin: 40px auto;
+}
+
+.iv-question-card {
+  padding: 28px;
+}
+.iv-question-card .q-type {
+  display: inline-block;
+  padding: 4px 10px;
+  background: rgba(34, 211, 238, 0.15);
+  color: #67e8f9;
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 14px;
+}
+.iv-question-card .q-text {
+  font-size: 19px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+.iv-question-card textarea {
+  min-height: 160px;
+  font-size: 14px;
+}
+.iv-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.iv-progress {
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.iv-feedback {
+  padding: 24px;
+}
+.iv-score-circle {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: conic-gradient(var(--primary) var(--p), rgba(255, 255, 255, 0.08) 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.iv-score-circle::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: var(--bg-1);
+}
+.iv-score-circle .score {
+  position: relative;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.iv-criteria {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin: 16px 0;
+}
+@media (max-width: 700px) {
+  .iv-criteria { grid-template-columns: repeat(2, 1fr); }
+}
+.iv-crit {
+  text-align: center;
+  padding: 10px;
+  background: var(--surface);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.iv-crit .lbl { font-size: 10px; color: var(--text-muted); text-transform: uppercase; }
+.iv-crit .val { font-size: 22px; font-weight: 700; color: var(--accent); }

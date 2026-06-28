@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Report — CareerOS AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="container">
+    <h1>Career Report</h1>
+    <p class="text-muted mb-3">Generate AI career recommendations, skill gap analysis and a downloadable PDF report.</p>
+
+    <div class="glass mb-3">
+      <h3 style="margin-bottom:12px;">Generate New Report</h3>
+      <div class="grid grid-3" style="align-items:end;">
+        <div class="form-group">
+          <label>Based on Assessment</label>
+          <select id="assessment-select"></select>
+        </div>
+        <div class="form-group">
+          <label>Career Goal (optional)</label>
+          <input type="text" id="career-goal" placeholder="e.g., Senior Backend Engineer" />
+        </div>
+        <button class="btn btn-primary" id="generate-btn" style="margin-bottom:16px;">Generate AI Report</button>
+      </div>
+    </div>
+
+    <div class="glass mb-3">
+      <h3 style="margin-bottom:12px;">Quick Skill Gap Analysis</h3>
+      <div class="grid grid-3" style="align-items:end;">
+        <div class="form-group" style="grid-column:span 2;">
+          <label>Target Role</label>
+          <input type="text" id="target-role" placeholder="e.g., Data Scientist" />
+        </div>
+        <button class="btn btn-accent" id="skill-gap-btn" style="margin-bottom:16px;">Analyze</button>
+      </div>
+      <div id="skill-gap-result"></div>
+    </div>
+
+    <div id="report-container"></div>
+  </main>
+<script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/report.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock Interview — CareerOS AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/interview.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="container">
+    <h1>AI Mock Interview</h1>
+    <p class="text-muted mb-3">Personalized interview questions across technical, behavioral, scenario, system design and HR categories.</p>
+
+    <div id="iv-setup" class="iv-setup glass">
+      <h3 style="margin-bottom:12px;">Setup</h3>
+      <div class="form-group">
+        <label>Target Role</label>
+        <input type="text" id="iv-role" placeholder="e.g., Senior Backend Engineer" />
+      </div>
+      <div class="form-group">
+        <label>Difficulty</label>
+        <select id="iv-diff">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" id="start-iv" style="width:100%;">Start Interview</button>
+    </div>
+
+    <div id="iv-session" class="hidden">
+      <div class="glass iv-question-card">
+        <div class="iv-progress">
+          <span id="iv-progress-text">Question 1 of 8</span>
+          <div class="progress mt-1"><div class="progress-bar" id="iv-progress-bar" style="width:0%;"></div></div>
+        </div>
+        <span class="q-type" id="iv-qtype">technical</span>
+        <div class="q-text" id="iv-qtext"></div>
+        <textarea id="iv-answer" placeholder="Type your answer here. Aim for 3-5 sentences with concrete examples."></textarea>
+        <div class="iv-nav">
+          <button class="btn btn-ghost" id="iv-prev">← Previous</button>
+          <button class="btn btn-primary" id="iv-next">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="iv-feedback" class="hidden"></div>
+
+    <h3 class="section-title">Past Interviews</h3>
+    <div id="iv-history" class="row-list"></div>
+  </main>
+<script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/interview.js"></script>
+</body>
+</html>
